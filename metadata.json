@@ -1,0 +1,6 @@
+{
+  "name": "Reward.com Bank Bot",
+  "description": "An interactive, AI-powered banking assistant that lets you manage a simulated bank account, track branded Reward.com reward points, and deposit or convert them into cash rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
